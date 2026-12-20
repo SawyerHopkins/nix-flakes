@@ -1,12 +1,13 @@
 {
   pkgs,
   tsRuntime,
-  nvimConfig
+  nvimConfig,
+  userConfig
 }:
 let
   gitSetup = pkgs.callPackage ./git.nix {
-    userName = "Sawyer Hopkins";
-    userEmail = "sawyer@sawyerhopkins.com";
+    userName = userConfig.git.name;
+    userEmail = userConfig.git.email;
   };
 in
 pkgs.mkShell {
