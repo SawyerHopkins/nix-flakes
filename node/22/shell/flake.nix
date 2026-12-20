@@ -14,7 +14,7 @@
     user-config = {
       url = "path:./config.nix";
       flake = false;
-    }
+    };
   };
 
   outputs = {
